@@ -1,9 +1,7 @@
 package aoc
 
 import (
-	"bufio"
 	"fmt"
-	"os"
 )
 
 const (
@@ -19,19 +17,7 @@ const (
 )
 
 func Day01() {
-	file, err := os.Open("data/day01.txt")
-	if err != nil {
-		fmt.Printf("Error reading input: %v\n", err)
-		return
-	}
-	defer file.Close()
-
-	// Read file into slice of lines
-	var lines []string
-	scanner := bufio.NewScanner(file)
-	for scanner.Scan() {
-		lines = append(lines, scanner.Text())
-	}
+	lines := parseInputFile(1)
 
 	var (
 		part1        int

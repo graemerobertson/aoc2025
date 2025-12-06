@@ -9,6 +9,7 @@ import (
 // Map day numbers (as strings) to their respective runner functions.
 var runners = map[string]func(){
 	"1": aoc.Day01,
+	"2": aoc.Day02,
 }
 
 func main() {
