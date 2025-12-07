@@ -12,6 +12,7 @@ var runners = map[string]func(){
 	"2": aoc.Day02,
 	"3": aoc.Day03,
 	"4": aoc.Day04,
+	"5": aoc.Day05,
 }
 
 func main() {
